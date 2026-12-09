@@ -1,0 +1,18 @@
+# Artefactos de compilacion (el .exe compilado se distribuye en GitHub Releases)
+build/
+dist/
+*.spec
+ffmpeg.exe
+
+# Salidas temporales y pruebas locales
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+Grabaciones_Esports/
+esports_emg_config.json
+tutorial/output/
+exe_smoke*/
+demo_verificacion/
+*.zip

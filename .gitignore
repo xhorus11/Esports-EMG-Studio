@@ -1,6 +1,5 @@
-# Artefactos de compilacion (el .exe compilado se distribuye en GitHub Releases)
+# Artefactos temporales de compilacion (el ejecutable final en dist/ SI se incluye en el repo)
 build/
-dist/
 *.spec
 ffmpeg.exe
 

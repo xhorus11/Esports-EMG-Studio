@@ -8,13 +8,15 @@ Registra de forma sincronizada **sEMG bilateral** (Antebrazo Derecho = Mouse + A
 
 ## Descarga Rápida para Compañeros (Sin instalar Python)
 
-1. Descarga el paquete ejecutable listo para usar desde la sección **Releases**:
+Tienes **dos formas** de obtener el ejecutable listo para usar:
+1. **Desde el repositorio directamente (`Code → Download ZIP` o `git clone`):**
+   - El ejecutable compilado ya está incluido dentro del repositorio en [`dist/Esports_EMG_Studio/Esports_EMG_Studio.exe`](dist/Esports_EMG_Studio/Esports_EMG_Studio.exe).
+   - Solo descomprime y haz doble clic en **`Abrir_Esports_EMG_Studio.bat`** (o directamente en `dist\Esports_EMG_Studio\Esports_EMG_Studio.exe`).
+2. **O desde la sección Releases (paquete `.zip` compacto):**
    👉 **[Descargar Esports_EMG_Studio_v2.0_Windows.zip (Release v2.0.0)](https://github.com/xhorus11/Esports-EMG-Studio/releases/latest)**
-2. Descomprime el archivo `.zip` en cualquier carpeta de tu computador Windows.
 3. Mira el video tutorial incluido (**9 min, español latino**) antes de tu primera medición:
-   🎥 **[Tutorial_Esports_EMG_Studio.mp4](tutorial/Tutorial_Esports_EMG_Studio.mp4)** *(también viene incluido dentro del `.zip`)*
-4. Abre **`Esports_EMG_Studio.exe`** (o `Abrir_Esports_EMG_Studio.bat`).
-   - Puedes probar todas las funciones sin hardware seleccionando protocolo **`demo`**.
+   🎥 **[Tutorial_Esports_EMG_Studio.mp4](tutorial/Tutorial_Esports_EMG_Studio.mp4)**
+4. Puedes probar todas las funciones sin hardware seleccionando protocolo **`demo`**.
 
 ---
 
